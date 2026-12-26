@@ -22,7 +22,8 @@
         min-height: 100vh;
         background: var(--bg);
         color: var(--text);
-        font: 16px/1.65 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        overflow-wrap: anywhere;
+        font: 16px/1.65 -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
       }
       main {
         width: min(760px, calc(100vw - 32px));
@@ -77,78 +78,27 @@
       <article class="card">
         <p class="eyebrow">Ad Astra Web Clipper</p>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: 2026-08-16</p>
-
-        <p>
-          Ad Astra Web Clipper is a Chrome extension for extracting the current
-          web article and saving it to an Ad Astra service controlled by the
-          user or organization.
-        </p>
-
-        <h2>Data Processed</h2>
-        <p>
-          The extension may process the current page URL, page title, article
-          text, selected text, sync history, Ad Astra address, Ad Astra
-          username, and Ad Astra password.
-        </p>
-        <p>
-          The Ad Astra password is used only to sign in to the configured Ad
-          Astra service. It is not saved by the extension.
-        </p>
-        <p>
-          When AI-assisted article cleanup is enabled and normal extraction is
-          uncertain, selected article blocks may be sent to the configured Ad
-          Astra service for cleanup. The Ad Astra service may process those
-          blocks through its configured AI provider. Token usage is charged to
-          the user's Ad Astra account. The user can disable AI-assisted cleanup
-          in the extension settings before syncing.
-        </p>
-
-        <h2>Data Storage</h2>
-        <p>
-          Settings and sync history are stored locally in Chrome extension
-          storage. Some settings may use Chrome sync storage so they can follow
-          the same Chrome profile.
-        </p>
-        <p>
-          When the user syncs an article, the article content is sent to the
-          configured Ad Astra service, currently defaulting to
-          <code>https://www.catsdogs.site:8443</code>.
-        </p>
-
-        <h2>Data Sharing</h2>
-        <p>
-          The extension does not sell user data, use user data for advertising,
-          or share user data with third-party analytics providers.
-        </p>
-        <p>
-          The extension sends article data only to the Ad Astra service
-          configured in the extension. The extension does not contact an AI
-          provider directly. When AI-assisted cleanup is enabled, the configured
-          Ad Astra service may use its configured AI provider to process selected
-          article blocks under the service's configuration and privacy terms.
-        </p>
-        <p>
-          The use of information received from Chrome APIs adheres to the Chrome
-          Web Store User Data Policy, including the Limited Use requirements.
-        </p>
-
-        <h2>Permissions</h2>
-        <p>
-          The extension requests access to the default Ad Astra host so it can
-          log in and save articles.
-        </p>
-        <p>
-          For other websites, the extension uses active tab access or asks
-          Chrome for site access only when the user starts a sync action for
-          that site.
-        </p>
-
+        <p class="updated">Last updated: 2026-12-26</p>
+        <p>This policy covers Ad Astra Web Clipper (Pick) for Chrome, including the Chrome Web Store and GitHub editions. Pick helps you save reading material and learn words with the Ad Astra service you choose. Ordinary saves do not use AI.</p>
+        <h2>What you choose to share</h2>
+        <p>When you sign in, Pick sends your login details to your configured Ad Astra service. The default address is https://www.catsdogs.site:8443. Pick stores a session credential locally to keep you signed in. It does not save your password. Your service provides your account, vocabulary profile, available features and usage information.</p>
+        <p>When you sync a page or selection, Pick sends the title, source URL, available author and date, text, source position and included images to that service. Source-preserving saves can fetch referenced images from their hosts. These requests follow browser cross-origin rules, omit credentials and referrers, and reject redirects. Missing required image bytes prevent a complete source save.</p>
+        <p>When you choose Sync PDF on a supported paper, Pick retrieves the PDF from its source. It extracts text and renders selected page previews locally. Pick sends the extracted text, page links and available previews to your service. The original PDF file is not uploaded by this feature.</p>
+        <p>When you turn on YouTube caption hints, Pick reads visible captions or the transcript you select. It sends candidate words to your service to estimate which ones may be unfamiliar. Looking up a word sends the word to the dictionary service through Ad Astra. Only Add to vocab saves a vocabulary entry with its source, which may include the caption sentence, language, video ID, URL and timestamps. You can turn hints off in the player or in Pick.</p>
+        <h2>Optional AI and data sharing</h2>
+        <p>AI enhancement starts off for each article or selection. Turning it on prepares a temporary preview. Before sending, you can see the maximum usage and expand the upload details. Choose “Enhance with AI &amp; sync” to send the prepared material, including any embedded assets, to your Ad Astra service. Turning the switch off discards the preview. The same prepared article can be saved without AI.</p>
+        <p>If you request AI enhancement, your Ad Astra service may send readable text to its configured AI provider for cleanup and apply the usage shown in Pick. Pick does not call the AI provider directly. You can ask your service operator which provider it uses before sending sensitive material.</p>
+        <p>Pick does not sell your data or share it for advertising or third-party analytics. Its use of information received from Chrome APIs follows the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+        <h2>Storage and retention</h2>
+        <p>Chrome sync storage holds preferences such as the service address, language and file naming settings. Chrome may sync them across devices on your profile. Pick keeps recent sync history locally, including titles, URLs, times and results. It filters history to the last seven days and at most 100 entries.</p>
+        <p>The prepared AI preview, including embedded assets, is held in browser session storage. A preview expires after 15 minutes. Expired previews are cleared on the next preview update or when the browser session ends.</p>
+        <p>To check delivery or retry an interrupted save, Pick can keep request IDs, article content and assets locally. Retries reuse the original request. Work is tied to the original service and account. Requests without a verified owner stay paused. Verified completed commercial copies are eligible for local cleanup after seven days on a subsequent save. Pending or uncertain tasks and drafts retained by older versions are not automatically removed. The task store for these requests allows 6 MiB and ten unfinished tasks. If it fills up, capacity errors preserve existing content.</p>
+        <p>You can check sync history and request cancellation of eligible pending saves. A save may already have reached the service. Signing out or removing the extension does not delete material already saved to your account. Manage saved items in Ad Astra or contact your service operator for access, retention or deletion requests.</p>
+        <h2>Browser permissions</h2>
+        <p>The Chrome Web Store edition uses active tab and scripting access for actions such as clipping and caption hints. Pick can request site access for a source you revisit or a service you configure. It uses storage for settings and pending work, alarms for background checks, notifications for sync results and context menus for shortcuts.</p>
+        <p>The GitHub edition additionally requests broad access to supported publisher sites. After sign-in, its bundled compatibility rules can run when you visit those sites, read and change page content, modify or block network requests and manage site cookies. These changes may affect your site session. The Chrome Web Store edition does not include this publisher engine.</p>
         <h2>Contact</h2>
-        <p>
-          For privacy questions, contact the extension publisher through the
-          support contact listed on the Chrome Web Store page.
-        </p>
+        <p>For privacy questions, contact the publisher through the support contact on the <a href="https://chromewebstore.google.com/detail/hcchbnbpphdimaihhmlaididoeeabfid">Chrome Web Store listing</a> for Ad Astra Web Clipper. Do not include passwords, session credentials or private article content in a public issue.</p>
       </article>
     </main>
   </body>
