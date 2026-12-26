@@ -3,16 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ad Astra Web Clipper</title>
+    <title>Ad Astra Pick</title>
     <style>
       :root {
         color-scheme: light;
-        --bg: #f7f4ec;
+        --bg: #f8f8f6;
         --card: #ffffff;
-        --text: #13201f;
-        --muted: #5f6f6c;
-        --accent: #0f766e;
-        --border: rgba(29, 78, 72, 0.14);
+        --text: #262624;
+        --muted: #676763;
+        --accent: #ac3024;
+        --border: #e6e5e1;
       }
       * {
         box-sizing: border-box;
@@ -20,12 +20,13 @@
       body {
         margin: 0;
         min-height: 100vh;
+        padding: 24px 0;
         display: flex;
         align-items: center;
         justify-content: center;
         background: var(--bg);
         color: var(--text);
-        font: 16px/1.6 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", sans-serif;
       }
       main {
         width: min(560px, calc(100vw - 32px));
@@ -51,11 +52,27 @@
         margin: 0 0 20px;
         color: var(--muted);
       }
+      a { color: var(--accent); text-underline-offset: 3px; }
+      h2 { font-size: 18px; margin: 24px 0 6px; }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #161618;
+          --card: #232326;
+          --text: #f5f5f7;
+          --muted: #bcbcc1;
+          --border: #3a3a3c;
+          --accent: #ff958a;
+        }
+      }
+      @media (max-width: 480px) {
+        main { padding: 24px 20px; }
+      }
       a.button {
         display: inline-block;
         padding: 12px 18px;
         border-radius: 12px;
-        background: linear-gradient(135deg, #0f766e, #14b8a6);
+        background: #c6372a;
         color: #ffffff;
         font-weight: 700;
         text-decoration: none;
@@ -64,22 +81,20 @@
   </head>
   <body>
     <main>
-      <p class="eyebrow">Ad Astra Web Clipper</p>
-      <h1>Chrome extension for clipping articles to Ad Astra.</h1>
+      <p class="eyebrow">Ad Astra Pick</p>
+      <h1>Save articles and words to Ad Astra.</h1>
       <p>
-        Ad Astra Web Clipper extracts the current article and saves it to your
-        own Ad Astra service.
+        Clip an article, save a paper with page previews or look up a word in English YouTube captions.
       </p>
-      <h2>GitHub release 1.5.33</h2>
+      <h2>GitHub release 1.5.35</h2>
       <p>
-        Save papers with PDF page previews, check words in YouTube captions,
-        and choose AI enhancement separately for each article.
+        Turn on hints for one video or choose Always on for YouTube. Save a word to revisit the video from Review, right at the caption when a timestamp is available.
       </p>
       <p>
-        <a class="button" href="https://github.com/tangbin90/adastra-web-clipper-site/releases/download/v1.5.33/adastra-web-clipper-github-1.5.33.zip">Download GitHub build 1.5.33</a>
+        <a class="button" href="https://github.com/tangbin90/adastra-web-clipper-site/releases/download/v1.5.35/adastra-web-clipper-github-1.5.35.zip">Download GitHub build 1.5.35</a>
       </p>
       <p>
-        <a href="https://github.com/tangbin90/adastra-web-clipper-site/releases/tag/v1.5.33">Release notes and checksum</a>
+        <a href="https://github.com/tangbin90/adastra-web-clipper-site/releases/tag/v1.5.35">Release notes and checksum</a>
       </p>
       <p>
         This edition requires developer mode and broad publisher site permissions.
